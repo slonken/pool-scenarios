@@ -1329,11 +1329,24 @@ if(typeof module !== 'undefined' && module.exports){
   var data = WEEK13;
   var ESPN_SYNC = {
     week: 13,
-    asOf: '2026-12-06T18:05:00Z',
+    asOf: '2026-12-08T04:42:00Z',
     asOfLabel: 'Final',
-    synced: false,
+    synced: true,
     finals: {
-      0:{lock:0,score:'KC 17 – LAR 10 · Final'}
+      0:{lock:0,score:'KC 17 – LAR 10 · Final'},
+      1:{lock:0,score:'DET 20 – ATL 12 · Final'},
+      2:{lock:1,score:'JAX 9 – CHI 27 · Final'},
+      3:{lock:1,score:'CIN 10 – CLE 27 · Final'},
+      4:{lock:0,score:'GB 33 – NO 20 · Final'},
+      5:{lock:0,score:'SF 33 – NYG 23 · Final'},
+      6:{lock:1,score:'LAC 12 – TB 20 · Final'},
+      7:{lock:1,score:'WSH 20 – TEN 27 · Final'},
+      8:{lock:1,score:'PHI 38 – ARI 39 · Final'},
+      9:{lock:1,score:'MIA 10 – DEN 41 · Final'},
+      10:{lock:1,score:'CAR 17 – MIN 30 · Final'},
+      11:{lock:1,score:'BUF 24 – NE 26 · Final'},
+      12:{lock:1,score:'HOU 10 – PIT 13 · Final'},
+      13:{lock:1,score:'DAL 10 – SEA 36 · Final'}
     },
     leaders: {
     },
@@ -1342,10 +1355,23 @@ if(typeof module !== 'undefined' && module.exports){
     scheduled: {
     },
     probabilities: {
-      0:{home:0,source:'final'}
+      0:{home:0,source:'final'},
+      1:{home:0,source:'final'},
+      2:{home:1,source:'final'},
+      3:{home:1,source:'final'},
+      4:{home:0,source:'final'},
+      5:{home:0,source:'final'},
+      6:{home:1,source:'final'},
+      7:{home:1,source:'final'},
+      8:{home:1,source:'final'},
+      9:{home:1,source:'final'},
+      10:{home:1,source:'final'},
+      11:{home:1,source:'final'},
+      12:{home:1,source:'final'},
+      13:{home:1,source:'final'}
     },
     liveOddsSummary:{total:0,live:0,fallback:0},
-    matchedCount:1
+    matchedCount:14
   };
   var espnData = ESPN_SYNC;
   var earn = buildEarn(data.games, data.players);
