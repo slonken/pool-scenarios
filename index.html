@@ -1329,27 +1329,53 @@ if(typeof module !== 'undefined' && module.exports){
   var data = WEEK15;
   var ESPN_SYNC = {
     week: 15,
-    asOf: '2026-12-20T18:05:00Z',
+    asOf: '2026-12-22T04:42:00Z',
     asOfLabel: 'Final',
-    synced: false,
+    synced: true,
     finals: {
       0:{lock:0,score:'SF 31 – LAC 21 · Final'},
       1:{lock:0,score:'SEA 25 – PHI 17 · Final'},
-      2:{lock:1,score:'CHI 28 – BUF 34 · Final'}
+      2:{lock:1,score:'CHI 28 – BUF 34 · Final'},
+      3:{lock:1,score:'CIN 20 – CAR 45 · Final'},
+      4:{lock:1,score:'MIA 7 – GB 28 · Final'},
+      5:{lock:0,score:'JAX 16 – HOU 10 · Final'},
+      6:{lock:1,score:'CLE 13 – NYG 21 · Final'},
+      8:{lock:0,score:'NO 32 – TB 20 · Final'},
+      9:{lock:1,score:'IND 14 – TEN 20 · Final'},
+      10:{lock:0,score:'ATL 22 – WSH 21 · Final'},
+      11:{lock:0,score:'NYJ 35 – ARI 14 · Final'},
+      12:{lock:0,score:'DEN 31 – LV 30 · Final'},
+      13:{lock:1,score:'DAL 23 – LAR 30 · Final'},
+      14:{lock:0,score:'DET 27 – MIN 24 · Final'},
+      15:{lock:0,score:'NE 23 – KC 20 · Final'}
     },
     leaders: {
     },
     ties: {
+      7:{score:'BAL 13 – PIT 13 · Final/OT — Tie, 0 pts for all'}
     },
     scheduled: {
     },
     probabilities: {
       0:{home:0,source:'final'},
       1:{home:0,source:'final'},
-      2:{home:1,source:'final'}
+      2:{home:1,source:'final'},
+      3:{home:1,source:'final'},
+      4:{home:1,source:'final'},
+      5:{home:0,source:'final'},
+      6:{home:1,source:'final'},
+      7:{home:.5,source:'final-tie'},
+      8:{home:0,source:'final'},
+      9:{home:1,source:'final'},
+      10:{home:0,source:'final'},
+      11:{home:0,source:'final'},
+      12:{home:0,source:'final'},
+      13:{home:1,source:'final'},
+      14:{home:0,source:'final'},
+      15:{home:0,source:'final'}
     },
     liveOddsSummary:{total:0,live:0,fallback:0},
-    matchedCount:3
+    matchedCount:16
   };
   var espnData = ESPN_SYNC;
   var earn = buildEarn(data.games, data.players);
